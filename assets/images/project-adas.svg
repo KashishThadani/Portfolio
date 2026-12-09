@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#ECE9E2"/>
+  <rect x="64" y="68" width="512" height="264" rx="14" fill="#FAF9F6" stroke="#D8D4CA" stroke-width="2"/>
+  <path d="M160 288 L265 138 M480 288 L375 138" stroke="#2C595B" stroke-width="4" stroke-dasharray="10 8"/>
+  <rect x="275" y="168" width="90" height="56" rx="8" fill="#E8EFEF" stroke="#2C595B" stroke-width="2"/>
+  <circle cx="320" cy="196" r="10" fill="#2C595B"/>
+  <text x="320" y="110" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#1A232A">A01 ADAS · LKA / ACC / AEB</text>
+  <text x="320" y="302" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#525E67">YOLO + Radar Fusion · Kalman Filter · MPC · CAN</text>
+</svg>

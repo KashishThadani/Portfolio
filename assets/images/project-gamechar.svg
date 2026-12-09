@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#ECE9E2"/>
+  <rect x="116" y="72" width="408" height="256" rx="12" fill="#FAF9F6" stroke="#D8D4CA" stroke-width="2"/>
+  <rect x="148" y="108" width="120" height="150" rx="8" fill="#E8EFEF" stroke="#2C595B" stroke-width="1.5"/>
+  <rect x="292" y="114" width="196" height="18" rx="4" fill="#E2DFD7"/>
+  <rect x="292" y="148" width="160" height="14" rx="4" fill="#ECE9E2"/>
+  <rect x="292" y="176" width="180" height="14" rx="4" fill="#ECE9E2"/>
+  <rect x="292" y="204" width="140" height="14" rx="4" fill="#ECE9E2"/>
+  <text x="320" y="302" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#525E67">AI Game Character Designer · Streamlit</text>
+</svg>

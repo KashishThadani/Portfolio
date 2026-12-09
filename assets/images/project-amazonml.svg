@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#ECE9E2"/>
+  <rect x="84" y="72" width="472" height="256" rx="12" fill="#FAF9F6" stroke="#D8D4CA" stroke-width="2"/>
+  <rect x="122" y="128" width="112" height="112" rx="8" fill="#E8EFEF" stroke="#2C595B" stroke-width="1.5"/>
+  <rect x="264" y="136" width="112" height="96" rx="8" fill="#F3F1EC" stroke="#D8D4CA" stroke-width="1.5"/>
+  <rect x="406" y="136" width="112" height="96" rx="8" fill="#E8EFEF" stroke="#2C595B" stroke-width="1.5"/>
+  <path d="M234 184 H264 M376 184 H406" stroke="#2C595B" stroke-width="2"/>
+  <text x="178" y="188" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#2C595B">OCR + Image</text>
+  <text x="320" y="188" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#1A232A">TF-IDF + CNN</text>
+  <text x="462" y="188" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#2C595B">CatBoost</text>
+  <text x="320" y="294" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#525E67">Multimodal Attribute Extraction · Amazon ML</text>
+</svg>

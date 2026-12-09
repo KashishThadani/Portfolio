@@ -1,92 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kashish Thadani — Backend, Applied AI &amp; ADAS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>KASHISH THADANI</h1>
-            <p>Aspiring ML Engineer | Data Enthusiast</p>
-            <nav>
-                <ul class="navlist">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top">Kashish Thadani</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#focus">Focus</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- First Page: Intro + Photo -->
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Backend · Applied AI · ADAS</span>
+          <h1>Engineering reliable backends, applied AI, and autonomous mobility.</h1>
+          <p class="hero-lead">
+            I'm Kashish Thadani, a Backend &amp; ADAS Engineer at EKA Mobility building EV fleet telemetry systems,
+            real-time computer vision pipelines, and SAE A-BAJA AIR 4 autonomous vehicle software.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#work">View Projects</a>
+            <a class="btn-ghost" href="https://github.com/KashishThadani" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn-ghost" href="mailto:kashishthadani05@gmail.com">Email Me</a>
+          </div>
         </div>
-    </header>
-    
-    <section id="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>Hello! My Name is Kashish Thadani. I'm an aspiring Machine Learning Engineer, passionate 
-                about leveraging data-driven approaches to solve real-world problems. I have experience 
-                in dataset preparation, data visualization, computer vision, and building ML models that drive meaningful insights.</p>
+
+        <div class="photo-frame">
+          <img
+            src="assets/images/profile.jpg"
+            alt="Kashish Thadani"
+            onerror="this.onerror=null;this.src='assets/images/profile-placeholder.svg';"
+          />
         </div>
+      </div>
+    </div>
+
+    <!-- Three Backgrounds (Subtle & Concise) -->
+    <section id="focus">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Core Focus</h2>
+          <span class="section-note">Three domains, one engineering workflow</span>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <h3>Backend &amp; Telemetry</h3>
+            <p>Django REST Framework, FastAPI, Redis caching, Docker, and real-time EV telemetry pipelines.</p>
+          </article>
+          <article class="pillar">
+            <h3>Applied AI &amp; Vision</h3>
+            <p>Semantic RAG pipelines, YOLOv8/v10 perception, OCR, and Python operations research.</p>
+          </article>
+          <article class="pillar">
+            <h3>ADAS &amp; Edge Autonomy</h3>
+            <p>LKA, ACC, and AEB control, camera-radar fusion, CAN bus tooling, and TensorRT on Jetson.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="skills">
-        <div class="container">
-            <h2>Skills</h2>
-            <ul>
-                <li>Python, SQL</li>
-                <li>Machine Learning, Deep Learning</li>
-                <li>Data Analysis & Visualization</li>
-                <li>Computer Vision (OpenCV, TensorFlow)</li>
-                <li>Libraries: Pandas, NumPy, Scikit-Learn, PyTorch, TensorFlow</li>
-            </ul>
+    <!-- Projects (Each with Photo, GitHub Link & Video Modal) -->
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Selected Work</h2>
+          <span class="section-note">Click any card for photos &amp; demo video</span>
         </div>
+
+        <div class="filter-row" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="adas" type="button">ADAS</button>
+          <button class="filter-btn" data-filter="ai" type="button">Applied AI</button>
+          <button class="filter-btn" data-filter="backend" type="button">Backend</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
     </section>
 
-    <section id="projects">
-        <div class="container">
-            <h2>Projects</h2>
-            <div class="project">
-                <h3>Project 1: Optimal Ship Routing Application</h3>
-                <p>Details: Optimizing ship routes for fuel efficiency, safety, and comfort.</p>
-                <a href="#">View Project</a>
-            </div>
-
-            <div class="project">
-                <h3>Project 2: Document Verification System</h3>
-                <p>Details: Automating document verification using AI/ML techniques for RAC under DRDO.</p>
-                <a href="#">View Project</a>
-            </div>
-
-            <div class="project">
-                <h3>Project 3: Book Review System</h3>
-                <p>Details: A book review system to rank and review books.</p>
-                <a href="#">View Project</a>
-            </div>
-
-            <div class="project">
-                <h3>Project 4: Sports Celebrity Classification Model</h3>
-                <p>Built a model that classifies sports celebrities based on their images using deep learning techniques.</p>
-            </div>
-
-            <div class="project">
-                <h3>Project 5: Traffic light and Speed Detection</h3>
-                <p>Built a model that classifies sports celebrities based on their images using deep learning techniques.</p>
-            </div>
-
-            <div class="project">
-                <h3>Project 6: Real Time plant monitoring system</h3>
-                <p>Built a model that classifies sports celebrities based on their images using deep learning techniques.</p>
-            </div>
-
+    <!-- Experience -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Experience &amp; Highlights</h2>
+          <span class="section-note">B.Tech CSE (AIML), 2022–2026</span>
         </div>
+        <div class="exp-list">
+          <div class="exp-item">
+            <div>
+              <div class="exp-title">Backend Developer &amp; ADAS Engineer · EKA Mobility</div>
+              <div class="exp-sub">DRF APIs, Redis telemetry caching, and fleet workflows for the ekaconnect EV SaaS platform.</div>
+            </div>
+            <div class="exp-date">Feb 2026 – Present</div>
+          </div>
+          <div class="exp-item">
+            <div>
+              <div class="exp-title">Python Development Intern · Cummins Turbo Technologies</div>
+              <div class="exp-sub">Built automated shift-scheduling and machine workload optimization algorithms in Python.</div>
+            </div>
+            <div class="exp-date">Oct – Dec 2024</div>
+          </div>
+          <div class="exp-item">
+            <div>
+              <div class="exp-title">Team Captain · AAcroracerZ (SAE A-BAJA 2025) &amp; SAE TIFAN 2025</div>
+              <div class="exp-sub">Led autonomous vehicle &amp; agri-vision teams to All India Rank 4 nationally in both events.</div>
+            </div>
+            <div class="exp-date">2024 – 2025</div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer>
-        <div class="container">
-            <p>Connect with me: <a href="kashishthadani05@gmail.com">Email</a> | <a href="https://linkedin.com/in/your-profile">LinkedIn</a></p>
+    <!-- Contact -->
+    <section id="contact">
+      <div class="wrap contact-box">
+        <div>
+          <h2 style="margin:0 0 0.3rem; font-size:1.3rem;">Let's Connect</h2>
+          <span class="section-note">Pune, India · Open to Backend, Applied AI &amp; ADAS roles</span>
         </div>
-    </footer>
+        <div class="contact-links">
+          <a class="btn-primary" href="mailto:kashishthadani05@gmail.com">kashishthadani05@gmail.com</a>
+          <a class="btn-ghost" href="https://github.com/KashishThadani" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Kashish Thadani</div>
+  </footer>
+
+  <!-- Project Photos + Video Modal -->
+  <div class="modal-backdrop" id="mediaModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">Project Demo</h3>
+        <button class="close-btn" id="closeModalBtn" type="button">Close</button>
+      </div>
+      <div class="modal-media" id="modalStage"></div>
+      <div class="thumb-strip" id="thumbStrip"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#ECE9E2"/>
+  <rect x="84" y="72" width="472" height="256" rx="12" fill="#FAF9F6" stroke="#D8D4CA" stroke-width="2"/>
+  <path d="M135 260 Q 250 130, 340 210 T 505 140" fill="none" stroke="#2C595B" stroke-width="3.5"/>
+  <circle cx="135" cy="260" r="8" fill="#2C595B"/>
+  <circle cx="505" cy="140" r="8" fill="#2C595B"/>
+  <text x="320" y="302" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#525E67">DEAP Genetic Routing · Cartopy GIS</text>
+</svg>

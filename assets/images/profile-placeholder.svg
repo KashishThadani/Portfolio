@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#F3F1EC"/>
+  <circle cx="200" cy="185" r="72" fill="#E2DFD7"/>
+  <path d="M88 430c0-66 50-112 112-112s112 46 112 112" fill="#E2DFD7"/>
+  <text x="200" y="468" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#76818A">
+    Add assets/images/profile.jpg
+  </text>
+</svg>

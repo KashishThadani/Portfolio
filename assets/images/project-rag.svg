@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#ECE9E2"/>
+  <rect x="74" y="84" width="140" height="232" rx="10" fill="#FAF9F6" stroke="#D8D4CA" stroke-width="2"/>
+  <rect x="250" y="128" width="140" height="144" rx="10" fill="#E8EFEF" stroke="#2C595B" stroke-width="2"/>
+  <rect x="426" y="84" width="140" height="232" rx="10" fill="#FAF9F6" stroke="#D8D4CA" stroke-width="2"/>
+  <path d="M214 200 H250 M390 200 H426" stroke="#2C595B" stroke-width="2.5"/>
+  <text x="144" y="204" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#1A232A">Policy Docs</text>
+  <text x="320" y="196" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C595B">Vector RAG</text>
+  <text x="320" y="218" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#525E67">MiniLM + Rules</text>
+  <text x="496" y="204" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#1A232A">Claim Decision</text>
+</svg>
